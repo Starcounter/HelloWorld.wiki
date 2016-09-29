@@ -20,6 +20,8 @@ The below example illustrates how to update the content of this repo using `git 
 
 ##### 4. A text editor window opens. Change all the "pick" commands to "edit" (or "e")
 
+:bulb: If you are in Vim, press <kbd>Insert</kbd> to enter the insert mode.
+
 Save the text editor and exit
 
 Now the interactive rebase starts. After each step, the commit is already done. You can alter the commit (by running `git commit --amend` ) continue (`git rebase --continue`)
