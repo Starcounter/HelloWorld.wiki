@@ -8,11 +8,11 @@ The below example illustrates how to update the content of this repo using `git 
 
 ##### 1. Checkout the current tutorial branch
 
-`git checkout tutorial-20160426`
+`git checkout tutorial-20160606`
 
 ##### 2. Start a new branch of it, using the current date:
 
-`git checkout -b tutorial-20160603`
+`git checkout -b tutorial-20160929`
 
 ##### 3. Start rewriting the history, starting from first commit:
 
